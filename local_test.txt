@@ -1,0 +1,20 @@
+id=0
+peers=3
+iface=eth0
+block=2048
+run=30
+cpu=1
+skip=1000
+Конфигурация корректна
+#9186	REDUCE cov: 105 ft: 307 corp: 56/1075b lim: 58 exec/s: 0 rss: 36Mb L: 15/58 MS: 1 CopyPart-
+#9588	REDUCE cov: 105 ft: 307 corp: 56/1074b lim: 58 exec/s: 0 rss: 36Mb L: 4/58 MS: 2 ChangeByte-EraseBytes-
+#10000	DONE   cov: 105 ft: 307 corp: 56/1074b lim: 58 exec/s: 0 rss: 37Mb
+###### Recommended dictionary. ######
+"\000\000" # Uses: 191
+"\377\014" # Uses: 191
+"block" # Uses: 169
+"\206eers" # Uses: 138
+"\001\000\000\000\000\000\000\004" # Uses: 77
+"ic" # Uses: 92
+###### End of recommended dictionary. ######
+Done 10000 runs in 0 second(s)
